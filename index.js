@@ -8,7 +8,7 @@ const GITHUB_SECRET = "oisndoi938y923oe98923h9h98y9y908";
 
 app.use(express.json());
 
-console.log("testing out the push features from github ......");
+console.log("another one +++++++++++++++++ from github ......");
 
 app.post("/webhook", (req, res) => {
     const signature = req.headers["x-hub-signature-256"];
